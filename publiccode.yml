@@ -1,7 +1,10 @@
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 name: pyWSArchiPRO
 releaseDate: '2019-02-01'
 url: 'https://github.com/UniversitaDellaCalabria/pyWSArchiPRO'
+organisation:
+  name: Università della Calabria
+  uri: 'urn:x-italian-pa:unical'
 developmentStatus: beta
 landingURL: 'https://github.com/UniversitaDellaCalabria/pyWSArchiPRO'
 softwareType: library
@@ -18,33 +21,28 @@ maintenance:
 legal:
   license: AGPL-3.0-only
 localisation:
-  localisationReady: no
+  localisationReady: false
   availableLanguages:
     - it
-it:
-  countryExtensionVersion: '0.2'
-  riuso:
-    codiceIPA: unical
 description:
   it:
-    genericName: pyWSArchiPRO
     localisedName: pyWSArchiPRO
     shortDescription: 'Protocollazioni e recupero Documenti da WSArchiPRO con Python '
     longDescription: |
       Protocollazione e recupero documenti da WSArchiPRO con Python tramite interfaccia ws SOAP.
 
       Qui di seguito è presentato un esempio di recupero di un protocollo:
-      ~~~~ 
+      ~~~~
       from protocollo_ws.protocollo import Protocollo wsclient = Protocollo(wsdl_url=PROT_URL, username=PROT_LOGIN, password=PROT_PASSW, aoo=PROTOCOLLO_AOO, anno=2018, numero=234234)
 
       # Recupera
       wsclient.get()
-      
+
       # Salva i file in locale
       wsclient.dumpfiles()
-      
+
       # Renderizza il documento che descrive il flusso di protocollazione (dataXML).
       wsclient.render_dataXML()
-      ~~~~ 
+      ~~~~
     features:
       - Protocollazione
